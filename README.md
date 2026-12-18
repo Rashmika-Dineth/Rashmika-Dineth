@@ -252,8 +252,8 @@ Explore additional embedded systems and electronics development projects.
 
 Interested in embedded systems, robotics, electronics, industrial automation, research collaborations and engineering opportunities.
 
-- **GitHub:** [Rashmika-Dineth](https://github.com/Rashmika-Dineth)
-- **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
+- **GitHub:** [Rashmika-Dineth-GitHub](https://github.com/Rashmika-Dineth)
+- **LinkedIn:** [Rashmika-Dineth-Linkedin](https://www.linkedin.com/in/rashmika902)
 - **Location:** Riihimäki, Finland
 
 **Thanks for visiting my engineering portfolio!** 🚀
