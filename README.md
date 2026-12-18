@@ -104,7 +104,7 @@ Engineering and identification work involving a parallel delta robot system.
 
 ### Dobot XYZ Controller
 
-<a href="[https://github.com/Rashmika-Dineth/Dobot-XYZ-Controller](https://github.com/Rashmika-Dineth/Dobot-XYZ-Controller)"> \<img src="./images/dobot_xyz_controller.jpg" width="100%" alt="Dobot XYZ Controller"> \</a>
+<a href="[https://github.com/Rashmika-Dineth/Dobot-XYZ-Controller](https://github.com/Rashmika-Dineth/Dobot-XYZ-Controller)"> <img src="./images/dobot_xyz_controller.jpg" width="100%" alt="Dobot XYZ Controller"> \</a>
 
 Software-based robot control and XYZ motion demonstrations.
 
@@ -160,7 +160,8 @@ Embedded development and investigation of Bluetooth interference.
 ### Bluetooth Interference – Part 2
 
 <a href="[https://github.com/Rashmika-Dineth/bluetooth_interference_part_2](https://github.com/Rashmika-Dineth/bluetooth_interference_part_2)">
-<img src="/images/bluetooth_interference_part_2.jpg" width="100%" alt="Bluetooth Interference Part 2">
+
+<img src="./images/bluetooth_interference_part_2.jpg" width="100%" alt="Bluetooth Interference Part 2">
 </a>
 
 Further development and investigation of Bluetooth communication and pulse timing.
