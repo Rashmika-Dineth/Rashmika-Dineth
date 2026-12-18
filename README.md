@@ -38,7 +38,7 @@ PLC training modules, electrical design and practical engineering learning resou
 
 ### Dobot Conveyor Modularization
 
-<a href="[https://github.com/Rashmika-Dineth/dobot_conveyor_modularization](https://github.com/Rashmika-Dineth/dobot_conveyor_modularization)">
+<a href="https://github.com/Rashmika-Dineth/dobot_conveyor_modularization">
 <img src="./images/dobot_conveyor_modularization.jpg" width="100%" alt="Dobot Conveyor Modularization">
 </a>
 
@@ -56,7 +56,7 @@ Modular conveyor development and integration with robotic automation systems.
 
 ### Dobot Mini Dual Conveyor
 
-<a href="[https://github.com/Rashmika-Dineth/dobot_mini_dual_conveyor](https://github.com/Rashmika-Dineth/dobot_mini_dual_conveyor)">
+<a href="https://github.com/Rashmika-Dineth/dobot_mini_dual_conveyor">
 <img src="./images/dobot_mini_dual_conveyor.jpg" width="100%" alt="Dobot Mini Dual Conveyor">
 </a>
 
@@ -71,7 +71,7 @@ Dual conveyor control and robotic system integration.
 
 ### Dobot M1 Pro Identification
 
-<a href="[https://github.com/Rashmika-Dineth/dobot_m1_pro_identification](https://github.com/Rashmika-Dineth/dobot_m1_pro_identification)">
+<a href="https://github.com/Rashmika-Dineth/dobot_m1_pro_identification">
 <img src="./images/dobot_m1_pro_identification.jpg" width="100%" alt="Dobot M1 Pro">
 </a>
 
@@ -89,7 +89,7 @@ Development and identification work involving the Dobot M1 Pro robotic platform.
 
 ### Delta Robot Identification
 
-<a href="[https://github.com/Rashmika-Dineth/delta_robot_identification](https://github.com/Rashmika-Dineth/delta_robot_identification)">
+<a href="https://github.com/Rashmika-Dineth/delta_robot_identification">
 <img src="./images/delta_robot_identification.jpg" width="100%" alt="Delta Robot">
 </a>
 
@@ -104,7 +104,7 @@ Engineering and identification work involving a parallel delta robot system.
 
 ### Dobot XYZ Controller
 
-<a href="[https://github.com/Rashmika-Dineth/Dobot-XYZ-Controller](https://github.com/Rashmika-Dineth/Dobot-XYZ-Controller)"> <img src="./images/dobot_xyz_controller.jpg" width="100%" alt="Dobot XYZ Controller"> \</a>
+<a href="https://github.com/Rashmika-Dineth/Dobot-XYZ-Controller"> <img src="./images/dobot_xyz_controller.jpg" width="100%" alt="Dobot XYZ Controller"> \</a>
 
 Software-based robot control and XYZ motion demonstrations.
 
@@ -126,7 +126,7 @@ Software-based robot control and XYZ motion demonstrations.
 
 ### Vevor Electronics Re-engineering
 
-<a href="[https://github.com/Rashmika-Dineth/re_engineering_vavor_electronics](https://github.com/Rashmika-Dineth/re_engineering_vavor_electronics)">
+<a href="https://github.com/Rashmika-Dineth/re_engineering_vavor_electronics">
 <img src="./images/re_engineering_vavor_electronics.jpg" width="100%" alt="Vevor Electronics Re-engineering">
 </a>
 
@@ -141,7 +141,7 @@ Electronics re-engineering and software-based development.
 
 ### Bluetooth Interference – Part 1
 
-<a href="[https://github.com/Rashmika-Dineth/bluetooth_interference](https://github.com/Rashmika-Dineth/bluetooth_interference)">
+<a href="https://github.com/Rashmika-Dineth/bluetooth_interference">
 <img src="./images/bluetooth_interference.png" width="100%" alt="Bluetooth Interference Part 1">
 </a>
 
@@ -159,7 +159,7 @@ Embedded development and investigation of Bluetooth interference.
 
 ### Bluetooth Interference – Part 2
 
-<a href="[https://github.com/Rashmika-Dineth/bluetooth_interference_part_2](https://github.com/Rashmika-Dineth/bluetooth_interference_part_2)">
+<a href="https://github.com/Rashmika-Dineth/bluetooth_interference_part_2">
 
 <img src="./images/bluetooth_interference_part_2.jpg" width="100%" alt="Bluetooth Interference Part 2">
 </a>
@@ -175,7 +175,7 @@ Further development and investigation of Bluetooth communication and pulse timin
 
 ### Embedded Electronics
 
-<a href="[https://github.com/Rashmika-Dineth?tab=repositories](https://github.com/Rashmika-Dineth?tab=repositories)">
+<a href="https://github.com/Rashmika-Dineth?tab=repositories">
 <img src="./images/embeded.png" width="100%" alt="Embedded Electronics">
 </a>
 
