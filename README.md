@@ -4,7 +4,7 @@
 
 **Engineering intelligent systems through hardware, software and automation.**
 
-I'm an engineering professional and ICT in Robotics bachelor's student at Häme University of Applied Sciences (HAMK), Finland, with 8+ years of professional experience in software development and electronics test engineering.
+I'm an engineering professional and ICT in Robotics bachelor's student at Häme University of Applied Sciences (HAMK), Finland, with 8+ years of professional experience in  electronics test engineering.
 
 Currently working as a **Student Assistant at HAMK, Riihimäki**, contributing to practical engineering projects, PLC development, robotics and laboratory activities.
 
