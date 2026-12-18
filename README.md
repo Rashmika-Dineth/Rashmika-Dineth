@@ -8,7 +8,7 @@ I'm an engineering professional and ICT in Robotics bachelor's student at Häme 
 
 Currently working as a **Student Assistant at HAMK, Riihimäki**, contributing to practical engineering projects, PLC development, robotics and laboratory activities.
 
-\
+
 
 
 ---
@@ -17,15 +17,15 @@ Currently working as a **Student Assistant at HAMK, Riihimäki**, contributing t
 
 ## ⚙️ Industrial Automation & Robotics
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### Beckhoff Training Kit Design
 
-\<a href="[https://github.com/Rashmika-Dineth/beckhoff_training_kits_design](https://github.com/Rashmika-Dineth/beckhoff_training_kits_design)">
-\<img src="images/beckhoff-training-kits.jpg" width="100%" alt="Beckhoff PLC Training Kits">
-\</a>
+<a href="[https://github.com/Rashmika-Dineth/beckhoff_training_kits_design](https://github.com/Rashmika-Dineth/beckhoff_training_kits_design)">
+<img src="[images/beckhoff-training-kits.jpg](https://github.com/Rashmika-Dineth/beckhoff_training_kits_design/blob/main/images/Image%20(20).jpg)" width="100%" alt="Beckhoff PLC Training Kits">
+</a>
 
 PLC training modules, electrical design and practical engineering learning resources.
 
@@ -33,14 +33,14 @@ PLC training modules, electrical design and practical engineering learning resou
 
 [View Repository →](https://github.com/Rashmika-Dineth/beckhoff_training_kits_design)
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### Dobot Conveyor Modularization
 
-\<a href="[https://github.com/Rashmika-Dineth/dobot_conveyor_modularization](https://github.com/Rashmika-Dineth/dobot_conveyor_modularization)">
-\<img src="images/dobot-conveyor.jpg" width="100%" alt="Dobot Conveyor Modularization">
-\</a>
+<a href="[https://github.com/Rashmika-Dineth/dobot_conveyor_modularization](https://github.com/Rashmika-Dineth/dobot_conveyor_modularization)">
+<img src="images/dobot-conveyor.jpg" width="100%" alt="Dobot Conveyor Modularization">
+</a>
 
 Modular conveyor development and integration with robotic automation systems.
 
@@ -48,17 +48,17 @@ Modular conveyor development and integration with robotic automation systems.
 
 [View Repository →](https://github.com/Rashmika-Dineth/dobot_conveyor_modularization)
 
-\</td>
-\</tr>
+</td>
+</tr>
 
-\<tr>
-\<td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 ### Dobot Mini Dual Conveyor
 
-\<a href="[https://github.com/Rashmika-Dineth/dobot_mini_dual_conveyor](https://github.com/Rashmika-Dineth/dobot_mini_dual_conveyor)">
-\<img src="images/dobot-mini-dual-conveyor.jpg" width="100%" alt="Dobot Mini Dual Conveyor">
-\</a>
+<a href="[https://github.com/Rashmika-Dineth/dobot_mini_dual_conveyor](https://github.com/Rashmika-Dineth/dobot_mini_dual_conveyor)">
+<img src="images/dobot-mini-dual-conveyor.jpg" width="100%" alt="Dobot Mini Dual Conveyor">
+</a>
 
 Dual conveyor control and robotic system integration.
 
@@ -66,14 +66,14 @@ Dual conveyor control and robotic system integration.
 
 [View Repository →](https://github.com/Rashmika-Dineth/dobot_mini_dual_conveyor)
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### Dobot M1 Pro Identification
 
-\<a href="[https://github.com/Rashmika-Dineth/dobot_m1_pro_identification](https://github.com/Rashmika-Dineth/dobot_m1_pro_identification)">
-\<img src="images/dobot-m1-pro.jpg" width="100%" alt="Dobot M1 Pro">
-\</a>
+<a href="[https://github.com/Rashmika-Dineth/dobot_m1_pro_identification](https://github.com/Rashmika-Dineth/dobot_m1_pro_identification)">
+<img src="images/dobot-m1-pro.jpg" width="100%" alt="Dobot M1 Pro">
+</a>
 
 Development and identification work involving the Dobot M1 Pro robotic platform.
 
@@ -81,17 +81,17 @@ Development and identification work involving the Dobot M1 Pro robotic platform.
 
 [View Repository →](https://github.com/Rashmika-Dineth/dobot_m1_pro_identification)
 
-\</td>
-\</tr>
+</td>
+</tr>
 
-\<tr>
-\<td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 ### Delta Robot Identification
 
-\<a href="[https://github.com/Rashmika-Dineth/delta_robot_identification](https://github.com/Rashmika-Dineth/delta_robot_identification)">
-\<img src="images/delta-robot.jpg" width="100%" alt="Delta Robot">
-\</a>
+<a href="[https://github.com/Rashmika-Dineth/delta_robot_identification](https://github.com/Rashmika-Dineth/delta_robot_identification)">
+<img src="images/delta-robot.jpg" width="100%" alt="Delta Robot">
+</a>
 
 Engineering and identification work involving a parallel delta robot system.
 
@@ -99,12 +99,12 @@ Engineering and identification work involving a parallel delta robot system.
 
 [View Repository →](https://github.com/Rashmika-Dineth/delta_robot_identification)
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### Dobot XYZ Controller
 
-\<a href="[https://github.com/Rashmika-Dineth/Dobot-XYZ-Controller](https://github.com/Rashmika-Dineth/Dobot-XYZ-Controller)"> \<img src="images/dobot-xyz-controller.jpg" width="100%" alt="Dobot XYZ Controller"> \</a>
+<a href="[https://github.com/Rashmika-Dineth/Dobot-XYZ-Controller](https://github.com/Rashmika-Dineth/Dobot-XYZ-Controller)"> \<img src="images/dobot-xyz-controller.jpg" width="100%" alt="Dobot XYZ Controller"> \</a>
 
 Software-based robot control and XYZ motion demonstrations.
 
@@ -112,23 +112,23 @@ Software-based robot control and XYZ motion demonstrations.
 
 [View Repository →](https://github.com/Rashmika-Dineth/Dobot-XYZ-Controller)
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🔌 Embedded Systems & Electronics
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### Vevor Electronics Re-engineering
 
-\<a href="[https://github.com/Rashmika-Dineth/re_engineering_vavor_electronics](https://github.com/Rashmika-Dineth/re_engineering_vavor_electronics)">
-\<img src="images/vevor-electronics.jpg" width="100%" alt="Vevor Electronics Re-engineering">
-\</a>
+<a href="[https://github.com/Rashmika-Dineth/re_engineering_vavor_electronics](https://github.com/Rashmika-Dineth/re_engineering_vavor_electronics)">
+<img src="images/vevor-electronics.jpg" width="100%" alt="Vevor Electronics Re-engineering">
+</a>
 
 Electronics re-engineering and software-based development.
 
@@ -136,14 +136,14 @@ Electronics re-engineering and software-based development.
 
 [View Repository →](https://github.com/Rashmika-Dineth/re_engineering_vavor_electronics)
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### Bluetooth Interference – Part 1
 
-\<a href="[https://github.com/Rashmika-Dineth/bluetooth_interference](https://github.com/Rashmika-Dineth/bluetooth_interference)">
-\<img src="images/bluetooth-interference-part1.jpg" width="100%" alt="Bluetooth Interference Part 1">
-\</a>
+<a href="[https://github.com/Rashmika-Dineth/bluetooth_interference](https://github.com/Rashmika-Dineth/bluetooth_interference)">
+<img src="images/bluetooth-interference-part1.jpg" width="100%" alt="Bluetooth Interference Part 1">
+</a>
 
 Embedded development and investigation of Bluetooth interference.
 
@@ -151,17 +151,17 @@ Embedded development and investigation of Bluetooth interference.
 
 [View Repository →](https://github.com/Rashmika-Dineth/bluetooth_interference)
 
-\</td>
-\</tr>
+</td>
+</tr>
 
-\<tr>
-\<td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 ### Bluetooth Interference – Part 2
 
-\<a href="[https://github.com/Rashmika-Dineth/bluetooth_interference_part_2](https://github.com/Rashmika-Dineth/bluetooth_interference_part_2)">
-\<img src="images/bluetooth-interference-part2.jpg" width="100%" alt="Bluetooth Interference Part 2">
-\</a>
+<a href="[https://github.com/Rashmika-Dineth/bluetooth_interference_part_2](https://github.com/Rashmika-Dineth/bluetooth_interference_part_2)">
+<img src="images/bluetooth-interference-part2.jpg" width="100%" alt="Bluetooth Interference Part 2">
+</a>
 
 Further development and investigation of Bluetooth communication and pulse timing.
 
@@ -169,14 +169,14 @@ Further development and investigation of Bluetooth communication and pulse timin
 
 [View Repository →](https://github.com/Rashmika-Dineth/bluetooth_interference_part_2)
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### Embedded Electronics
 
-\<a href="[https://github.com/Rashmika-Dineth?tab=repositories](https://github.com/Rashmika-Dineth?tab=repositories)">
-\<img src="images/embedded-electronics.jpg" width="100%" alt="Embedded Electronics">
-\</a>
+<a href="[https://github.com/Rashmika-Dineth?tab=repositories](https://github.com/Rashmika-Dineth?tab=repositories)">
+<img src="images/embedded-electronics.jpg" width="100%" alt="Embedded Electronics">
+</a>
 
 Explore additional embedded systems and electronics development projects.
 
@@ -184,9 +184,9 @@ Explore additional embedded systems and electronics development projects.
 
 [Explore All Repositories →](https://github.com/Rashmika-Dineth?tab=repositories)
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -236,14 +236,14 @@ Explore additional embedded systems and electronics development projects.
 
 # 📊 GitHub Statistics
 
-\<p align="center">
-\<a href="[https://github.com/Rashmika-Dineth](https://github.com/Rashmika-Dineth)">
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Rashmika-Dineth&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Rashmika-Dineth\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics">
-\</a>
-\<a href="[https://github.com/Rashmika-Dineth](https://github.com/Rashmika-Dineth)">
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Rashmika-Dineth&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Rashmika-Dineth\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages">
-\</a>
-\</p>
+<p align="center">
+<a href="[https://github.com/Rashmika-Dineth](https://github.com/Rashmika-Dineth)">
+<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Rashmika-Dineth&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Rashmika-Dineth\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics">
+</a>
+<a href="[https://github.com/Rashmika-Dineth](https://github.com/Rashmika-Dineth)">
+<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Rashmika-Dineth&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Rashmika-Dineth\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top anguages">
+</a>
+</p>
 
 ---
 
