@@ -23,7 +23,7 @@ Currently working as a **Student Assistant at HAMK, Riihimäki**, contributing t
 
 ### Beckhoff Training Kit Design
 
-<a href="[https://github.com/Rashmika-Dineth/beckhoff_training_kits_design](https://github.com/Rashmika-Dineth/beckhoff_training_kits_design)">
+<a href="https://github.com/Rashmika-Dineth/beckhoff_training_kits_design">
 <img src="./images/beckhoff_training_kits_design.jpg" width="100%" alt="Beckhoff PLC Training Kits">
 </a>
 
