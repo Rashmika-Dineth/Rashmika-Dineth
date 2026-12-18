@@ -24,7 +24,7 @@ Currently working as a **Student Assistant at HAMK, Riihimäki**, contributing t
 ### Beckhoff Training Kit Design
 
 <a href="[https://github.com/Rashmika-Dineth/beckhoff_training_kits_design](https://github.com/Rashmika-Dineth/beckhoff_training_kits_design)">
-<img src="[images/beckhoff-training-kits.jpg](https://github.com/Rashmika-Dineth/beckhoff_training_kits_design/blob/main/images/Image%20(20).jpg)" width="100%" alt="Beckhoff PLC Training Kits">
+<img src="./images/beckhoff_training_kits_design.jpg" width="100%" alt="Beckhoff PLC Training Kits">
 </a>
 
 PLC training modules, electrical design and practical engineering learning resources.
@@ -39,7 +39,7 @@ PLC training modules, electrical design and practical engineering learning resou
 ### Dobot Conveyor Modularization
 
 <a href="[https://github.com/Rashmika-Dineth/dobot_conveyor_modularization](https://github.com/Rashmika-Dineth/dobot_conveyor_modularization)">
-<img src="images/dobot-conveyor.jpg" width="100%" alt="Dobot Conveyor Modularization">
+<img src="/images/dobot_conveyor_modularization.jpg" width="100%" alt="Dobot Conveyor Modularization">
 </a>
 
 Modular conveyor development and integration with robotic automation systems.
@@ -57,7 +57,7 @@ Modular conveyor development and integration with robotic automation systems.
 ### Dobot Mini Dual Conveyor
 
 <a href="[https://github.com/Rashmika-Dineth/dobot_mini_dual_conveyor](https://github.com/Rashmika-Dineth/dobot_mini_dual_conveyor)">
-<img src="images/dobot-mini-dual-conveyor.jpg" width="100%" alt="Dobot Mini Dual Conveyor">
+<img src="./images/dobot_mini_dual_conveyor.jpg" width="100%" alt="Dobot Mini Dual Conveyor">
 </a>
 
 Dual conveyor control and robotic system integration.
@@ -72,7 +72,7 @@ Dual conveyor control and robotic system integration.
 ### Dobot M1 Pro Identification
 
 <a href="[https://github.com/Rashmika-Dineth/dobot_m1_pro_identification](https://github.com/Rashmika-Dineth/dobot_m1_pro_identification)">
-<img src="images/dobot-m1-pro.jpg" width="100%" alt="Dobot M1 Pro">
+<img src="/images/dobot_m1_pro_identification.jpg" width="100%" alt="Dobot M1 Pro">
 </a>
 
 Development and identification work involving the Dobot M1 Pro robotic platform.
@@ -90,7 +90,7 @@ Development and identification work involving the Dobot M1 Pro robotic platform.
 ### Delta Robot Identification
 
 <a href="[https://github.com/Rashmika-Dineth/delta_robot_identification](https://github.com/Rashmika-Dineth/delta_robot_identification)">
-<img src="images/delta-robot.jpg" width="100%" alt="Delta Robot">
+<img src="/images/delta_robot_identification.jpg" width="100%" alt="Delta Robot">
 </a>
 
 Engineering and identification work involving a parallel delta robot system.
